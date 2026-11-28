@@ -1,7 +1,7 @@
 ---
 title: Practice (Part 2)
 chapter: 2
-date: 2026-11-27
+date: 2026-11-21
 description: You still have to go get the reps. How one LinkedIn message turned into a volunteer shift, a couple of intros, and a director role in soccer.
 draft: false
 ---
